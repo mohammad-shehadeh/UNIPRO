@@ -25,7 +25,7 @@ const categories = [
   },
   {
     "name": "Anti Static HD",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104795/ewtcdjkpwax5reh8vsaz.png"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797106084/dkditi8tl7zdaz4dvh9m.png"
   },
   {
     "name": "3D 0.4MM Glass",
@@ -42,6 +42,13 @@ const categories = [
 ];
 
 const products = [
+  {
+    "category": "3D 0.4MM Glass",
+    "name": "14C",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797106111/bymt7jpenoeyjufybzhf.jpg"
+  },
   {
     "category": "Cuttable screen",
     "name": "SPEEDY REPAIR MATTY",
