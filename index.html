@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>SUNSHINE TOOLS</title>
+  <meta name="description" content="SUNSHINE TOOLS -  وأدوات ." />
+  <meta name="keywords" content="SUNSHINE TOOLS, إلكترونيات, أدوات صيانة,  , , " />
+  <meta name="author" content="SUNSHINE TOOLS " />
+
+  <meta property="og:title" content="SUNSHINE TOOLS" />
+  <meta property="og:description" content="SUNSHINE TOOLS ." />
+  <meta property="og:image" content="https://www.exinxun.com/images/assets/sunshine-logo.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/png" href="https://www.exinxun.com/images/assets/sunshine-logo.png" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header id="main-header">
+    <div class="top-bar">
+      <div class="logo-container">
+        <a href="#">
+          <img src="https://www.exinxun.com/images/assets/sunshine-logo.png" alt="شعار SUNSHINE TOOLS" class="logo" />
+        </a>
+      </div>
+
+      <div class="header-actions">
+        <button id="cart-button" class="cart-button" aria-label="عربة التسوق">
+          <i class="fas fa-shopping-bag"></i>
+          <span>سلة الشراء</span>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="categories-scroll" aria-label="فئات المنتجات">
+      <div class="categories-container" id="categories-container">
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="منتجاتنا المميزة">
+      <div class="slideshow-container">
+        <div class="mySlides fade">
+          <img src="https://res.cloudinary.com/dmyrt4caj/image/upload/v1796580114/bk47lbofopa7ztb4zjwx.jpg" alt="أدوات صيانة احترافية" />
+          <div class="slide-overlay">
+            <h2> خاصية الشحن السريع المزدوج  </h2>
+            <p>مخرج متوازٍ مُحسَّن | قابل للضبط ضمن نطاق 0-8.4 فولت</p>
+          </div>
+        </div>
+        <div class="mySlides fade">
+          <img src="https://res.cloudinary.com/dmyrt4caj/image/upload/v1796580120/lmierd8dcshuoeuiixoh.jpg" alt="أحدث الأدوات الإلكترونية" />
+          <div class="slide-overlay">
+            <h2>GEAR GLUE REMOVER</h2>
+            <p>يزيل الغراء المتكتل، والغراء الصلب، وغراء OCA</p>
+          </div>
+        </div>
+        <div class="mySlides fade">
+          <img src="https://res.cloudinary.com/dmyrt4caj/image/upload/v1796580107/qulhujnnj5c60wtijx5j.jpg" alt="منتجات احترافية عالية الجودة" />
+          <div class="slide-overlay">
+            <h2>أداء فائق وكفاءة عالية</h2>
+            <p>يعمل بلذكاء الصناعي</p>
+          </div>
+        </div>
+
+        <div class="dots-container">
+          <span class="dot" onclick="currentSlide(1)" aria-label="الشريحة 1"></span>
+          <span class="dot" onclick="currentSlide(2)" aria-label="الشريحة 2"></span>
+          <span class="dot" onclick="currentSlide(3)" aria-label="الشريحة 3"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" aria-labelledby="products-title">
+      <div class="section-header">
+        <h2 id="products-title">معرض المنتجات</h2>
+        <p>استكشف التشكيلة المختارة من أفضل معدات وأدوات صيانة الهاتف</p>
+      </div>
+
+      <div class="products-container" id="products-container" role="list">
+      </div>
+
+      <div class="filter-prompt">
+        <button class="details-btn"><i class="fas fa-hand-pointer"></i> اختر من التصنيفات أعلاه لعرض المنتجات المخصصة</button>
+      </div>
+    </section>
+
+    <section class="about-features">
+      <div class="feature-item">
+        <i class="fas fa-shield-alt"></i>
+        <span>منتجات أصيلة 100%</span>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-truck-fast"></i>
+        <span>توصيل سريع لكافة المناطق</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-modal" id="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="cart-title"><i class="fas fa-shopping-basket"></i> عربة التسوق</h2>
+        <button class="close" aria-label="إغلاق العربة">×</button>
+      </div>
+
+      <div class="cart-items" id="cart-items" role="list">
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>الإجمالي الكلي:</span>
+          <strong>₪<span id="cart-total-price">0.00</span></strong>
+        </div>
+        <button class="send-order-btn" id="send-order-btn">
+          <i class="fab fa-whatsapp"></i> تأكيد وإرسال الطلب عبر الواتساب
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-section">
+      <h3>ساعات العمل</h3>
+      <ul class="working-hours">
+        <li><span>الأحد - الخميس:</span> <span>9:00 ص - 5:30 م</span></li>
+        <li><span>السبت:</span> <span>9:30 ص - 5:30 م</span></li>
+        <li><span>الجمعة:</span> <span class="closed">مغلق</span></li>
+      </ul>
+    </div>
+
+<div class="footer-bottom">
+  <p>© 2027 <strong>Shehadeh Center</strong> | Product Catalog Only</p>
+  <p class="developer">Developed by: <span>Mohammad Shehadeh</span></p>
+</div>
+      <div class="payment-methods">
+        <i class="fab fa-cc-visa" title="Visa"></i>
+        <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+        <i class="fab fa-cc-paypal" title="PayPal"></i>
+        <i class="fab fa-cc-apple-pay" title="Apple Pay"></i>
+        <img src="https://www.raya.ps/cached_uploads/resize/650/315/2019/09/04/pib-logo-01-2-1567576456.png" alt="Arab Bank" />
+        <img src="https://reflectapp.com/wp-content/uploads/2022/02/reflectlogo1.png" alt="Reflect" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let lastScrollTop = 0;
+      const header = document.getElementById('main-header');
+      const scrollThreshold = 40;
+
+      window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (currentScroll > 20) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+
+        if (Math.abs(lastScrollTop - currentScroll) <= 5) return;
+
+        if (currentScroll > lastScrollTop && currentScroll > scrollThreshold) {
+          header.classList.add('hide-categories');
+        } else if (currentScroll < lastScrollTop) {
+          header.classList.remove('hide-categories');
+        }
+
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+      });
+    });
+  </script>
+</body>
+</html>
