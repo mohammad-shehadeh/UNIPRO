@@ -1,5 +1,9 @@
 const categories = [
   {
+    "name": "Cuttable screen",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105094/cqs2zs9pqifavap6idjx.jpg"
+  },
+  {
     "name": "Camera lens",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104975/nb4osc6m3fjt9w8fzbdd.jpg"
   },
