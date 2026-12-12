@@ -1,7 +1,11 @@
 const categories = [
   {
+    "name": "360 Privacy",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105598/s9bkbaf6sghkg9ecvjzc.png"
+  },
+  {
     "name": "Cuttable screen",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105094/cqs2zs9pqifavap6idjx.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105590/yletika66jdyhkuhslbs.png"
   },
   {
     "name": "Camera lens",
@@ -38,6 +42,41 @@ const categories = [
 ];
 
 const products = [
+  {
+    "category": "Cuttable screen",
+    "name": "SPEEDY REPAIR MATTY",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105627/fjmqypzryorjdhvlclsg.png"
+  },
+  {
+    "category": "Cuttable screen",
+    "name": "MATTE PRIVACY",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105626/fvifvjyagshqm7vlfuzo.png"
+  },
+  {
+    "category": "Cuttable screen",
+    "name": "NOANGLE HD PRIVACY",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105625/eik3xjj0e9krmucf6f4i.png"
+  },
+  {
+    "category": "Cuttable screen",
+    "name": "SPEEDY REPAIR HD",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105623/tdxsbztgahfay6thda1c.png"
+  },
+  {
+    "category": "Cuttable screen",
+    "name": "360 Matte Privacy",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797105622/qrnvm080vcpcnhr2h2xp.png"
+  },
   {
     "category": "‏back sticker",
     "name": "MIS-009",
