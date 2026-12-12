@@ -1,5 +1,33 @@
 const categories = [
   {
+    "name": "Camera lens",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104975/nb4osc6m3fjt9w8fzbdd.jpg"
+  },
+  {
+    "name": "Transparent Privacy",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104899/utbr8koe9floxfsvsog6.jpg"
+  },
+  {
+    "name": "Transparent HD",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104892/pojodtaexkfotgpztcc7.jpg"
+  },
+  {
+    "name": "Anti Static Privacy",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104861/njysddhjg74jexivcqu1.png"
+  },
+  {
+    "name": "Anti Static HD",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104795/ewtcdjkpwax5reh8vsaz.png"
+  },
+  {
+    "name": "3D 0.4MM Glass",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104751/mn5k8tm7xpoo8e9htxit.jpg"
+  },
+  {
+    "name": "3D pad Glass",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797104720/xi7df9u8aw4hwvomg3su.jpg"
+  },
+  {
     "name": "‏back sticker",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797099767/zjndildfg86qdfndthi9.jpg"
   }
