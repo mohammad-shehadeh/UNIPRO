@@ -1,12 +1,12 @@
 /* ==========================================================================
-   SUNSHINE TOOLS E-COMMERCE OFFICIAL THEME - FINAL VERSION
+   UNIPRO E-COMMERCE OFFICIAL THEME - FINAL VERSION
    ========================================================================== */
 
 /* ===== RESET & ROOT VARIABLES ===== */
 :root {
-  --primary: #225FA1;
-  --primary-dark: #174878;
-  --primary-light: #2E76C4;
+  --primary: #111111;
+  --primary-dark: #000000;
+  --primary-light: #E30613;
   --accent: #FFC72C;
   --white: #FFFFFF;
   --off-white: #F9FAFB;
@@ -21,7 +21,7 @@
   --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
-  --shadow-primary: 0 8px 20px rgba(34, 95, 161, 0.25);
+  --shadow-primary: 0 8px 20px rgba(0, 0, 0, 0.25);
   
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -120,9 +120,9 @@ header.scrolled {
 }
 
 .cart-button:hover {
-  background: var(--primary-dark);
+  background: var(--primary-light);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(34, 95, 161, 0.4);
+  box-shadow: 0 6px 20px rgba(227, 6, 19, 0.4);
 }
 
 .cart-button i {
@@ -144,7 +144,7 @@ header.scrolled {
 .categories-scroll {
   background: var(--white);
   border-top: 1px solid var(--gray-100);
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary-light);
   overflow: hidden;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -185,7 +185,7 @@ header.scrolled {
   bottom: 0;
   width: 0;
   height: 3px;
-  background: var(--primary);
+  background: var(--primary-light);
   transition: var(--transition);
   border-radius: var(--radius-full);
 }
@@ -213,7 +213,7 @@ header.scrolled {
 
 .category-card:hover img,
 .category-card.active img {
-  border-color: var(--primary);
+  border-color: var(--primary-light);
   transform: scale(1.1);
 }
 
@@ -301,7 +301,7 @@ header.scrolled {
 }
 
 .dot.active, .dot:hover {
-  background: var(--primary);
+  background: var(--primary-light);
   width: 28px;
 }
 
@@ -340,7 +340,7 @@ header.scrolled {
   position: absolute;
   width: 60px;
   height: 4px;
-  background: var(--primary);
+  background: var(--primary-light);
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
@@ -374,14 +374,14 @@ header.scrolled {
 .product-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: rgba(34, 95, 161, 0.2);
+  border-color: rgba(227, 6, 19, 0.2);
 }
 
 .discount-label {
   position: absolute;
   top: 10px;
   right: 10px;
-  background: var(--primary);
+  background: var(--primary-light);
   color: var(--white);
   padding: 0.3rem 0.8rem;
   border-radius: var(--radius-full);
@@ -393,7 +393,7 @@ header.scrolled {
 .category-card img {
   width: 50px;
   height: 50px;
-  object-fit: fill;        /* ✅ */
+  object-fit: fill;
   border-radius: var(--radius-full);
   border: 2px solid var(--gray-200);
   padding: 2px;
@@ -413,7 +413,7 @@ header.scrolled {
   padding: 0 1rem;
   font-size: 1.35rem;
   font-weight: 800;
-  color: var(--primary);
+  color: var(--primary-light);
   margin-bottom: 1rem;
 }
 
@@ -430,7 +430,7 @@ header.scrolled {
 }
 
 .selling-price {
-  color: var(--primary);
+  color: var(--primary-light);
 }
 
 .price.unavailable {
@@ -457,7 +457,7 @@ header.scrolled {
 }
 
 .add-to-cart:hover {
-  background: var(--primary);
+  background: var(--primary-light);
   transform: translateY(-2px);
 }
 
@@ -495,9 +495,9 @@ header.scrolled {
 }
 
 .quantity-controls button:hover {
-  background: var(--primary);
+  background: var(--primary-light);
   color: var(--white);
-  border-color: var(--primary);
+  border-color: var(--primary-light);
 }
 
 .quantity-controls .quantity {
@@ -553,15 +553,15 @@ header.scrolled {
 }
 
 .details-btn:hover {
-  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-light) 100%);
   transform: translateY(-3px);
-  box-shadow: 0 10px 25px rgba(34, 95, 161, 0.4);
+  box-shadow: 0 10px 25px rgba(227, 6, 19, 0.4);
   animation: none;
 }
 
 .details-btn:active {
   transform: translateY(-1px);
-  box-shadow: 0 5px 15px rgba(34, 95, 161, 0.3);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .details-btn i {
@@ -580,10 +580,10 @@ header.scrolled {
 
 @keyframes pulseButton {
   0%, 100% {
-    box-shadow: 0 8px 20px rgba(34, 95, 161, 0.25);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   }
   50% {
-    box-shadow: 0 8px 30px rgba(34, 95, 161, 0.45);
+    box-shadow: 0 8px 30px rgba(227, 6, 19, 0.45);
   }
 }
 
@@ -592,8 +592,8 @@ header.scrolled {
     background: var(--white);
   }
   50% {
-    background: #EAF2FB;
-    box-shadow: 0 0 20px rgba(34, 95, 161, 0.2);
+    background: #FDEAEB;
+    box-shadow: 0 0 20px rgba(227, 6, 19, 0.2);
   }
 }
 
@@ -619,13 +619,13 @@ header.scrolled {
 .about-content h2 {
   font-size: 2.2rem;
   font-weight: 800;
-  color: var(--primary);
+  color: var(--primary-light);
 }
 
 .about-divider {
   width: 70px;
   height: 4px;
-  background: var(--primary);
+  background: var(--primary-light);
   margin: 0.8rem auto 1.8rem;
   border-radius: var(--radius-full);
 }
@@ -661,13 +661,13 @@ header.scrolled {
 
 .feature-item:hover {
   background: var(--white);
-  border-color: var(--primary);
+  border-color: var(--primary-light);
   transform: translateY(-2px);
   box-shadow: var(--shadow-sm);
 }
 
 .feature-item i {
-  color: var(--primary);
+  color: var(--primary-light);
   font-size: 1.2rem;
 }
 
@@ -730,7 +730,7 @@ header.scrolled {
   align-items: center;
   padding: 1.2rem 1.5rem;
   background: var(--gray-50);
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary-light);
 }
 
 .modal-header h2 {
@@ -743,7 +743,7 @@ header.scrolled {
 }
 
 .modal-header h2 i {
-  color: var(--primary);
+  color: var(--primary-light);
 }
 
 .close {
@@ -763,7 +763,7 @@ header.scrolled {
 }
 
 .close:hover {
-  color: var(--primary);
+  color: var(--primary-light);
   background: var(--gray-100);
   transform: rotate(90deg);
 }
@@ -773,7 +773,7 @@ header.scrolled {
   max-height: 400px;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: var(--primary) var(--gray-100);
+  scrollbar-color: var(--primary-light) var(--gray-100);
   list-style: none;
 }
 
@@ -787,7 +787,7 @@ header.scrolled {
 }
 
 .cart-items::-webkit-scrollbar-thumb {
-  background: var(--primary);
+  background: var(--primary-light);
   border-radius: 10px;
 }
 
@@ -805,7 +805,7 @@ header.scrolled {
 
 .cart-item:hover {
   background: var(--white);
-  border-color: var(--primary);
+  border-color: var(--primary-light);
   box-shadow: var(--shadow-sm);
 }
 
@@ -864,9 +864,9 @@ header.scrolled {
 }
 
 .quantity-controls button:hover {
-  background: var(--primary);
+  background: var(--primary-light);
   color: var(--white);
-  border-color: var(--primary);
+  border-color: var(--primary-light);
 }
 
 .quantity-input {
@@ -883,7 +883,7 @@ header.scrolled {
 .item-total {
   font-size: 1rem;
   font-weight: 800;
-  color: var(--primary);
+  color: var(--primary-light);
 }
 
 .remove-item {
@@ -903,15 +903,15 @@ header.scrolled {
 }
 
 .remove-item:hover {
-  color: var(--primary);
-  background: #DCE9F7;
+  color: var(--primary-light);
+  background: #FDEAEB;
   transform: scale(1.1);
 }
 
 .cart-footer {
   padding: 1.2rem 1.5rem;
   background: var(--gray-50);
-  border-top: 2px solid var(--primary);
+  border-top: 2px solid var(--primary-light);
 }
 
 .cart-total {
@@ -928,7 +928,7 @@ header.scrolled {
 
 .cart-total strong {
   font-size: 1.5rem;
-  color: var(--primary);
+  color: var(--primary-light);
 }
 
 .send-order-btn {
@@ -961,7 +961,7 @@ footer {
   color: var(--gray-200);
   padding: 4rem 4% 1.5rem;
   margin-top: 4rem;
-  border-top: 4px solid var(--primary);
+  border-top: 4px solid var(--primary-light);
 }
 
 .footer-content {
@@ -998,7 +998,7 @@ footer {
   position: absolute;
   width: 35px;
   height: 3px;
-  background: var(--primary);
+  background: var(--primary-light);
   bottom: 0;
   right: 0;
 }
@@ -1060,7 +1060,7 @@ footer {
 }
 
 .social-icons a:hover {
-  background: var(--primary);
+  background: var(--primary-light);
   transform: translateY(-3px);
 }
 
@@ -1092,7 +1092,7 @@ footer {
 
 .newsletter button {
   padding: 0.6rem 1rem;
-  background: var(--primary);
+  background: var(--primary-light);
   color: var(--white);
   border: none;
   border-radius: var(--radius-sm);
